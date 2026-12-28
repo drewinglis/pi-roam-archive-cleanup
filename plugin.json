@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "drewinglis.archive-cleanup",
+	"version": "0.1.0",
+	"title": "Archive cleanup",
+	"description": "Deletes sessions for good once they have been archived for a while: 30 days, unless set otherwise.",
+	"icon": "delete",
+	"requires": ["pi.sessions"]
+}
