@@ -3,7 +3,7 @@
 	"version": "0.1.0",
 	"private": true,
 	"license": "MIT",
-	"description": "Deletes Pi Roam sessions for good once they have been archived for a while.",
+	"description": "Deletes sessions for good once they have been archived for a while: 30 days, unless set otherwise.",
 	"type": "module",
 	"engines": {
 		"node": ">=26.15.1"
